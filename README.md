@@ -1,11 +1,11 @@
-# Veranda Estate — First Home Rollout
+# Veranda Estate - First Home Rollout
 
 Responsive interactive front-end prototype for the first private-home rollout.
 
 ## Included
 - Operations overview: open, overdue, waiting and urgent requests
 - Central request queue with search and status filters
-- Request creation with optional image attachment selection
+- Request creation with optional image attachment preview
 - Ticket detail: assignment, priority, status, due date, next action, vendor details and activity comments
 - Principal, Manager and Staff view selector
 - Responsive desktop and mobile layouts
